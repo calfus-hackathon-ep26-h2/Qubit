@@ -1,3 +1,5 @@
+![Qubit: safe autonomy for industrial robots](assets/qubit-3d-banner.png)
+
 ⏳ Some decisions take seconds. Undoing them can take years.
 Across industries, systems are making decisions on their own every day. They are fast, efficient, and mostly right. ⚙️
 But mostly is the problem.
